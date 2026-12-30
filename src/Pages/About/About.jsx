@@ -5,11 +5,11 @@ import useReveal from '../../hooks/useReveal';
 import resume from '../../assets/Ponmaniresume1.1.pdf';
 
 const roles = [
-  'Freelancer',
-  'IT Trainer',
-  'Remote Worker',
-  'Frontend Developer',
   'Full Stack Developer',
+  'Frontend Developer',
+  'Technical Trainer',
+  'Remote Worker',
+  'Freelancer',
 ];
 
 const cards = [
@@ -86,7 +86,7 @@ export default function About() {
             <div className={styles.imgGlowRing} />
             <div className={styles.imgGlowRing2} />
             <img src={myself} alt="Ponmani" className={styles.imgPhoto} />
-            <div className={styles.imgBadge}>Frontend Dev</div>
+            <div className={styles.imgBadge}>Software Engineer</div>
           </div>
         </div>
 
@@ -141,7 +141,7 @@ export default function About() {
               <h4>Full Stack developer</h4>
               <small>@KICE Infosystems</small>
               <div className={styles.duration}>
-                <span>1 Year</span>
+                <span>1 Year & month</span>
                 <span>Present</span>
               </div>
               <p>Full Stack Developer and IT Trainer specializing in frontend development with React and backend development using Django. Experienced in building scalable web applications and training students through hands-on project-based learning.</p>
